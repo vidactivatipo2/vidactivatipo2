@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vida Activa Tipo 2</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #333;
+    }
+    header {
+      background: #2E86C1;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    nav {
+      background: #1C2833;
+      text-align: center;
+      padding: 15px;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px 20px;
+    }
+    section img {
+      max-width: 100%;
+      height: auto;
+      margin-top: 15px;
+      border-radius: 10px;
+    }
+    .estilos { background: #FDEDEC; }
+    .rutinas { background: #E8F8F5; }
+    .recetas { background: #FEF9E7; }
+    .prevencion { background: #EBF5FB; }
+    .foro { background: #F9EBEA; }
+    .estres { background: #EAF2F8; }
+    footer {
+      background: #1C2833;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    h2 {
+      margin-top: 0;
+    }
+    .foro form {
+      margin-top: 20px;
+    }
+    .foro input, .foro textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+    .foro button {
+      padding: 10px 20px;
+      background: #2E86C1;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    .foro button:hover {
+      background: #1B4F72;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Vida Activa Tipo 2</h1>
+    <p>Un espacio para prevenir la diabetes y fomentar un estilo de vida saludable</p>
+  </header>
+
+  <nav>
+    <a href="#estilos">Estilos de Vida</a>
+    <a href="#rutinas">Rutinas de Ejercicio</a>
+    <a href="#recetas">Recetas Saludables</a>
+    <a href="#prevencion">Prevención</a>
+    <a href="#foro">Foro</a>
+    <a href="#estres">Manejo del Estrés</a>
+  </nav>
+
+  <section id="estilos" class="estilos">
+    <h2>Estilos de Vida Saludables</h2>
+    <p>Hábitos que ayudan a prevenir la diabetes tipo 2: alimentación balanceada, sueño adecuado y actividad física constante.</p>
+    <a href="https://www.who.int/es/news-room/fact-sheets/detail/healthy-diet" target="_blank">Leer más en la OMS</a>
+    <img src="https://www.fundaciondiabetes.org/upload/web/2018/05/estilodevida.jpg" alt="Estilo de vida saludable">
+  </section>
+
+  <section id="rutinas" class="rutinas">
+    <h2>Rutinas de Ejercicio</h2>
+    <p>Planes de entrenamiento adaptados a todos los niveles.</p>
+    <a href="https://www.youtube.com/results?search_query=ejercicios+para+diabetes+tipo+2" target="_blank">Ver rutinas en YouTube</a>
+    <img src="https://www.salud.mapfre.es/media/2020/04/ejercicio-fisico.jpg" alt="Ejercicio físico">
+  </section>
+
+  <section id="recetas" class="recetas">
+    <h2>Recetas Saludables</h2>
+    <p>Recetas basadas en evidencia científica, bajas en azúcares y grasas saturadas.</p>
+    <a href="https://www.cdc.gov/diabetes/spanish/living/recipes.html" target="_blank">Recetas de la CDC</a>
+    <img src="https://www.hola.com/horizon/square/5583a2f42c11-comida-sana.jpg" alt="Comida saludable">
+  </section>
+
+  <section id="prevencion" class="prevencion">
+    <h2>Prevención de la Diabetes</h2>
+    <p>Consejos prácticos para reducir el riesgo de desarrollar diabetes tipo 2.</p>
+    <a href="https://www.diabetes.org/diabetes-risk/prevention" target="_blank">American Diabetes Association</a>
+    <img src="https://www.clinicadam.com/uploads/Diabetes.jpg" alt="Prevención de la diabetes">
+  </section>
+
+  <section id="foro" class="foro">
+    <h2>Foro de Experiencias y Debate</h2>
+    <p>Comparte tus experiencias, dudas y consejos sobre la prevención de la diabetes. (Ejemplo de foro estático).</p>
+    
+    <form>
+      <input type="text" placeholder="Tu nombre" required>
+      <textarea placeholder="Escribe tu mensaje..." rows="4" required></textarea>
+      <button type="submit">Publicar</button>
+    </form>
+    <img src="https://img.freepik.com/vector-premium/foro-en-linea-gente-que-habla_102902-2345.jpg" alt="Foro en línea">
+  </section>
+
+  <section id="estres" class="estres">
+    <h2>Manejo del Estrés y Autocuidado</h2>
+    <p>Técnicas de relajación, mindfulness, respiración y autocuidado.</p>
+    <a href="https://www.youtube.com/results?search_query=relajacion+mindfulness+estres" target="_blank">Videos de mindfulness en YouTube</a>
+    <img src="https://www.psicologia-online.com/uploads/articulos/como-manejar-el-estres.jpg" alt="Manejo del estrés">
+  </section>
+
+  <footer>
+    <p>© 2025 Vida Activa Tipo 2 - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
